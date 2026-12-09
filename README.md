@@ -11,7 +11,7 @@ All of these files were found and downloaded from the [BetaCraft server archive]
 ## Layout
 
 ```
-releases/   1.0.0, 1.1
+releases/   1.0.0, 1.1, 1.2.1 - 1.2.4
 beta/       b1.0 – b1.8.1
 alpha/      a1.1.0 – a1.2.6
 ```
@@ -24,8 +24,12 @@ Most files are named directly after their version, but a few are not. This table
 
 | Version | File |
 | ------- | ---- |
-| 1.0.0 | `releases/1.0.1.jar` |
+| 1.0, 1.0.1 | `releases/1.0.1.jar` |
 | 1.1 | `releases/1.1.jar` |
+| 1.2.1 | `releases/1.2.1.jar` |
+| 1.2.2 | `releases/1.2.2.jar` |
+| 1.2.3 | `releases/1.2.3.jar` |
+| 1.2.4 | `releases/1.2.4.jar` |
 
 ### Betas
 
